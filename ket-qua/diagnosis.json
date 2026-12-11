@@ -1,0 +1,83 @@
+{
+  "group": "03200",
+  "lots": {
+    "lo1": {
+      "flag": true,
+      "type": "L-XY",
+      "scope": "ALL",
+      "fix": {
+        "dx": -0.4,
+        "dy": 0.38
+      },
+      "evidence": "best_fix=(-0.40, +0.32)m xy_log_gain=0.533; soi 3 box Vong 2 va 3 box Vong 3: diem LiDAR trong box tang manh (vd s04f15:p1 894->2789, s01f29:p33 1113->1760), sau sua L-NONE, QC 0 nang 1 chinh (1/9)",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 6,
+      "final_file": "lo1_fixed.json"
+    },
+    "lo2": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Car med 4.386x1.827x1.559m, dz_g=+0.079m, E2=11%, E6=0%; soi 5 box Vong 2-3 va cam07 xac nhan dung huong; QC 0 nang 1 chinh (E3 1/9)",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 5,
+      "final_file": ""
+    },
+    "lo3": {
+      "flag": true,
+      "type": "L-YAW",
+      "scope": "Cyclist",
+      "fix": {
+        "dyaw": 3.1416
+      },
+      "evidence": "cyc_opp_collinear_rate=0.700 (7/10), cyc_mean_ang_deg=114.6; cam08 s03f45:p2 & p34 xac nhan Cyclist nguoc 180 deg; sau --class Cyclist --dyaw 3.1416 ve L-NONE, QC 2 nang 1 chinh (max 1/11)",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 6,
+      "final_file": "lo3_fixed.json"
+    },
+    "lo4": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {
+        "scale_l": 1.176,
+        "scale_w": 1.176,
+        "scale_h": 1.176,
+        "keep_base": true
+      },
+      "evidence": "Car med 3.540x1.486x1.274m (in_table_4_3=0.0, e3_rate=0.356); sau scale 1.176 keep-base Car med 4.16x1.75x1.50m (in4.3=64%, E3=1%), ve L-NONE, QC 1 nang 1 chinh",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 6,
+      "final_file": "lo4_fixed.json"
+    },
+    "lo5": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Car med 4.116x1.741x1.504m, dz_g=+0.143m, E2=29%, E3=0%; soi 5 box va cam01/cam06 xac nhan dung huong; QC 0 nang 1 chinh (E2 1/11)",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 5,
+      "final_file": ""
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "ALL",
+      "fix": {
+        "dz": -0.45
+      },
+      "evidence": "Car median_dz_ground=+0.518m (E2=71.1%), Cyclist +0.555m (E2=67.8%); sau --dz -0.45 Car dz=+0.068m (E2=27%), ve L-NONE, QC 0 nang 1 chinh (E2 1/9)",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 6,
+      "final_file": "lo6_fixed.json"
+    }
+  }
+}

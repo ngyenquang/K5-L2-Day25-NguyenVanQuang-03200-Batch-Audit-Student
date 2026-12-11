@@ -1,0 +1,5 @@
+lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo1,lo,ALL,dx;dy,-0.40;0.38,L-XY toan lo do lech truc mat bang khi xuat pre-label; toi uu hoa diem phi-mat-dat (-0.40; +0.34)m va soi 3 box Vong 2 xac nhan lech cum diem,220,L-XY (best_fix_hypot=0.512m xy_log_gain=0.533 E6_car=9%),L-NONE (Car E6=4% Cyc E6=0% Ped E6=0%),s01f29:p33;s05f39:p29;s05f39:p24
+lo3,lo,Cyclist,dyaw,3.1416,L-YAW nguoc dau 180 deg tren Cyclist; cyc_opp_collinear=70% va cam08 xac nhan s03f45:p2/p34 nguoc chieu thuc te,38,L-YAW (cyc_opp_collinear=0.700 mean_ang=114.6deg),L-NONE (cyc_opp_collinear=0.300),s03f14:p25;s05f24:p9;s01f33:p9
+lo4,lo,Car,scale_l;scale_w;scale_h;keep_base,1.176;1.176;1.176;true,L-SIZE co nho dong loat Car khoang 0.85x (~3.54x1.49x1.27m vs 4.05x1.73x1.49m cac lo khac); giu day box de khong lech z,135,L-SIZE (med=3.54x1.49x1.27m in4.3=0% E3=36%),L-NONE (med=4.16x1.75x1.50m in4.3=64% E3=1%),s04f27:p7;s04f07:p6;s03f52:p31
+lo6,lo,ALL,dz,-0.45,L-Z toan lo bay cao khoang +0.45..+0.52m so voi mat duong LiDAR va cac lo khac,192,L-Z (med_dz_car=+0.518m E2_car=71% E2_cyc=68%),L-NONE (med_dz_car=+0.068m E2_car=27%),s04f47:p5;s04f47:p8;s01f43:p7

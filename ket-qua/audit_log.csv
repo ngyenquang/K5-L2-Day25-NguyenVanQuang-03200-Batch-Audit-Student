@@ -1,0 +1,41 @@
+lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo1,s04f15,p1,Car,1,P1,N,E7,chinh,lo,N,batch_rule_xy bat co L-XY: best_fix=(-0.40; +0.32)m xy_log_gain=0.533; chuyen P2 soi
+lo2,s03f33,p4,Car,1,P1,N,OK,,lo,N,L-NONE: khong co lo; Car 4.39x1.83x1.56 E2=11% E3=2% E6=0%; chuyen P2 kiem chung
+lo3,s03f45,p2,Cyclist,1,P2,N,E1,nang,lo,N,batch_rule_yaw bat co L-YAW: cyc_opp_collinear=70.0% mean=114.6deg; chuyen P3 soi
+lo4,s03f52,p13,Car,1,P2,N,E3,chinh,lo,N,batch_rule_size bat co L-SIZE: Car 3.54x1.49x1.27 in4.3=0% E3=35.6%; chuyen P3 soi
+lo5,s01f18,p26,Car,1,P3,N,OK,,lo,N,L-NONE: khong co lo; Car 4.12x1.74x1.50 E2=29% E3=0%; chuyen P1 kiem chung
+lo6,s01f43,p19,Car,1,P3,N,E2,chinh,lo,N,batch_rule_base bat co L-Z: dz_ground_car=+0.518m E2=71.1%; chuyen P1 soi
+lo1,s04f15,p1,Car,2,P2,Y,E7,chinh,lo,Y,d=6.5m sc=0.935 lech khung LiDAR (894 diem truoc -> 2789 diem sau dich -0.40/+0.38)
+lo1,s04f15,p22,Car,2,P2,Y,E7,chinh,lo,Y,d=14.5m sc=0.927 khung truot khoi than xe (200 diem -> 919 diem sau dich)
+lo1,s03f49,p7,Cyclist,2,P2,Y,E7,chinh,lo,Y,d=7.9m khung Cyclist lech cum diem (158 diem -> 438 diem sau dich)
+lo2,s03f33,p4,Car,2,P2,Y,OK,,le,N,d=4.6m 4.12x1.69x1.57m 3786 diem dz_g=+0.110m om sat mat duong
+lo2,s01f44,p23,Cyclist,2,P2,Y,OK,,le,N,cam07 xac nhan xe dap chay dung huong 355.9deg dz_g=+0.146m 85 diem
+lo2,s01f44,p8,Cyclist,2,P2,Y,E2,nhe,le,N,loi le d=19.8m 1.37x0.74x1.64m dz_g=+0.344m tren via he khong phai loi lo
+lo3,s03f45,p2,Cyclist,2,P3,Y,E1,nang,lo,Y,cam08 xac nhan xe may dien chay nguoc chieu voi yaw=173.6deg (+180deg sai)
+lo3,s03f45,p34,Cyclist,2,P3,Y,E1,nang,lo,Y,cam08 xac nhan nguoi di xe dap nguoc dau 180deg voi yaw=174.8deg
+lo3,s03f14,p17,Cyclist,2,P3,Y,E1,nang,lo,Y,yaw=192.7deg nguoc -177.1deg so voi Car p4 cach 5.7m
+lo4,s03f52,p13,Car,2,P3,Y,E3,chinh,lo,Y,d=8.3m 3.84x1.52x1.16m co E3 thap hon than xe (251 diem -> 1333 diem sau scale)
+lo4,s02f06,p12,Car,2,P3,Y,E3,chinh,lo,Y,d=13.0m sc=0.912 3.35x1.62x1.17m co E3 nho hon than xe (216 -> 661 diem)
+lo4,s03f52,p14,Car,2,P3,Y,E3,chinh,lo,Y,d=11.0m sc=0.814 3.72x1.44x1.24m co E3 be hon khoang 0.85x (315 -> 569 diem)
+lo5,s01f18,p26,Car,2,P1,Y,OK,,le,N,d=6.5m sc=0.954 4.32x1.70x1.43m 2118 diem dz_g=+0.199m khop LiDAR
+lo5,s04f58,p10,Cyclist,2,P1,Y,OK,,le,N,cam01/cam06 xac nhan dung huong 178.6deg dz_g=+0.10m
+lo5,s05f19,p23,Cyclist,2,P1,Y,OK,,le,N,d=4.5m cam06 xac nhan dung huong 352.4deg 512 diem dz_g=+0.105m
+lo6,s01f43,p19,Car,2,P1,Y,E2,chinh,lo,Y,d=6.4m sc=0.932 bay cao dz_g=+0.557m (2132 -> 2455 diem sau ha -0.45m)
+lo6,s01f43,p10,Car,2,P1,Y,E2,chinh,lo,Y,d=8.1m sc=0.973 bay cao dz_g=+0.526m (1357 -> 1569 diem sau ha -0.45m)
+lo6,s01f43,p23,Cyclist,2,P1,Y,E2,chinh,lo,Y,d=9.5m sc=0.489 bay cao dz_g=+0.549m (354 -> 528 diem sau ha -0.45m)
+lo1,s01f29,p33,Car,3,P3,Y,OK,,lo,Y,xac minh sau sua d=6.8m sc=0.922 diem trong box tang 1113->1760 om than xe
+lo1,s05f39,p29,Car,3,P3,Y,OK,,lo,Y,xac minh sau sua d=14.4m diem trong box tang 139->852 om tron xe
+lo1,s05f39,p24,Cyclist,3,P3,Y,OK,,lo,Y,xac minh sau sua d=10.6m diem trong box tang 211->382 om dung xe dap
+lo2,s05f28,p8,Car,3,P1,Y,OK,,le,N,kiem cheo d=6.1m 4.44x1.89x1.44m 2320 diem dz_g=+0.097m chuan
+lo2,s01f44,p19,Cyclist,3,P1,Y,OK,,le,N,kiem cheo cam07 dung huong 21.4deg 374 diem dz_g=+0.192m chuan
+lo3,s03f14,p25,Cyclist,3,P1,Y,OK,,lo,Y,xac minh sau dyaw=pi: yaw=7.0deg dong chieu Car p4 (9.8deg) cach 6.7m
+lo3,s05f24,p9,Cyclist,3,P1,Y,OK,,lo,Y,xac minh sau dyaw=pi: yaw=4.4deg 297 diem dz_g=-0.070m dung huong
+lo3,s01f33,p9,Cyclist,3,P1,Y,OK,,lo,Y,xac minh sau dyaw=pi: sc=0.714 yaw=10.7deg thuan chieu luong xe
+lo4,s04f27,p7,Car,3,P1,Y,OK,,lo,Y,xac minh sau scale 1.176 keep-base: 4.61x1.85x1.45m diem 1086->2490 dz_g=+0.083m
+lo4,s04f07,p6,Car,3,P1,Y,OK,,lo,Y,xac minh sau scale 1.176 keep-base: 4.78x1.86x1.51m diem 2424->4423
+lo4,s03f52,p31,Car,3,P1,Y,OK,,lo,Y,xac minh sau scale 1.176 keep-base: 4.39x1.92x1.44m diem 832->1274
+lo5,s04f13,p12,Car,3,P2,Y,OK,,le,N,kiem cheo d=7.1m 4.37x1.81x1.42m 2346 diem dz_g=+0.229m dat
+lo5,s01f18,p17,Cyclist,3,P2,Y,OK,,le,N,kiem cheo d=18.2m sc=0.536 182 diem dz_g=-0.205m khong loi he thong
+lo6,s04f47,p5,Car,3,P2,Y,OK,,lo,Y,xac minh sau dz=-0.45m: d=7.5m sc=0.949 dz_g +0.490->+0.040m diem 1506->1756
+lo6,s04f47,p8,Car,3,P2,Y,OK,,lo,Y,xac minh sau dz=-0.45m: d=7.6m sc=0.941 dz_g +0.603->+0.153m diem 2380->2745
+lo6,s01f43,p7,Cyclist,3,P2,Y,OK,,lo,Y,xac minh sau dz=-0.45m: d=14.3m sc=0.341 dz_g +0.560->+0.110m diem 151->192
